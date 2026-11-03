@@ -18,16 +18,16 @@
 ### MLOps Engineer
 **Fractal Analytics | Dec 2021 – Present** (>4 years)
 
-- Building **scalable ML pipelines** using **Azure Machine Learning**, **Azure Functions**, **Azure DevOps pipelines**, **Blob Storage**, and **Container Registries**.  
+- Building scalable ML pipelines using Azure Machine Learning, Azure Functions, Azure DevOps pipelines, Blob Storage, and Container Registries.  
 - Automating model training, deployment, and monitoring processes across multiple environments.  
-- Orchestrating **end-to-end MLOps pipelines** setup and deployment on **Vertex AI**, including the establishment of **CI/CD pipelines** for automated training and model deployment.  
+- Orchestrating end-to-end MLOps pipelines setup and deployment on Vertex AI, including the establishment of CI/CD pipelines for automated training and model deployment.  
 
 
 ### **Data Analyst**  
 **City Development Solutions | Sep 2020 – Feb 2021**
 
 - Collected, cleaned, and processed real estate market data for analysis.  
-- Automated data collection using **Python** and **Beautiful Soup**, reducing manual effort and increasing efficiency.  
+- Automated data collection using Python and Beautiful Soup, reducing manual effort and increasing efficiency.  
 - Produced analytical reports and visualizations to support business decisions.
 
 ---
@@ -50,8 +50,10 @@ Department of Computer Systems Software
 
 ## 📜 Certificates
 
+- *Claude Certified Architect - Foundations* (2026)
+- *DevOps та Kubernetes. Practical Intensive+* (2026)
 - *XcelUp! SQL Bootcamp Ninja* - Fractal (2025)
-- AWS Cloud Technical Essentials - Coursera Project (2024)
+- *AWS Cloud Technical Essentials* - Coursera Project (2024)
 - *Containerization Using Docker* — Coursera Project (2024)  
 - *Linux for Developers* — Coursera (2023)  
 - *Program in Data Science, Analytics and Data Engineering* — Great Learning (2021)  
